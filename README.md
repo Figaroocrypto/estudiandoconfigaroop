@@ -1,2 +1,0 @@
-# estudiandoconfigaroop
-github page
